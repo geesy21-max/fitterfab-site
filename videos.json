@@ -1,0 +1,8 @@
+{
+  "_nota": "Mapa central dos vídeos de apresentação por idioma. O site usa o arquivo local (letreiros queimados); youtube = URL não listada (embed permitido) usada pelo app (Sobre) e pela ficha da Play. Fallback = pt-BR.",
+  "fallback": "pt-BR",
+  "pt-BR": {"arquivo": "/img/promo-pt.mp4", "poster": "/img/promo-pt.jpg", "youtube": "https://www.youtube.com/watch?v=3ggFqKrAdx8"},
+  "en-US": {"arquivo": "/img/promo-en.mp4", "poster": "/img/promo-en.jpg", "youtube": "https://www.youtube.com/watch?v=Luf7jUzrRfA"},
+  "es-419": {"arquivo": "/img/promo-es.mp4", "poster": "/img/promo-es.jpg", "youtube": "https://www.youtube.com/watch?v=UafkzzVa8ME"},
+  "id": {"arquivo": "/img/promo-id.mp4", "poster": "/img/promo-id.jpg", "youtube": "https://www.youtube.com/watch?v=W3-rPiIwqnE"}
+}
